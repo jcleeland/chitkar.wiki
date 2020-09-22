@@ -2,6 +2,6 @@ Welcome to the chitkar wiki!
 
 [Development Roadmap]
 
-[Installation Notes]
+[[Installation Notes]]
 
 [Documentation]
